@@ -1,8 +1,8 @@
 # Stian Skogbrott
 
-**AI systems engineering · Agent execution assurance · Applied AI · Critical infrastructure**
+**Physical AI · Agent governance · AI systems engineering · Critical infrastructure**
 
-I design and build software that connects AI reasoning to **controlled, observable real-world actions**. My work spans Python, API integrations, identity and authorization, distributed systems, operational networks and evidence-driven evaluation.
+I design and build software that connects AI reasoning to **controlled, observable real-world actions**. My current focus is the safety and assurance of autonomous infrastructure operations through [Agentic-Datacenter](https://github.com/agentic-datacenter/agentic-datacenter) and [REMORA Research](https://github.com/darklordVirtual/REMORA-research). My work spans Python, API integrations, identity and authorization, distributed systems, operational networks and evidence-driven evaluation.
 
 **My engineering principle:** a model can propose an action; it should not grant itself the authority to execute it.
 
@@ -10,7 +10,28 @@ I design and build software that connects AI reasoning to **controlled, observab
 
 ## Selected engineering work
 
-### 1. [REMORA Research](https://github.com/darklordVirtual/REMORA-research): Governed AI execution
+### 1. [Agentic-Datacenter (ADC)](https://github.com/agentic-datacenter/agentic-datacenter): Test autonomous operations before they reach production
+
+**Creator and maintainer.** A public, source-available proving ground for Physical AI, agent governance and autonomous infrastructure operations.
+
+[<img src="https://raw.githubusercontent.com/agentic-datacenter/agentic-datacenter/main/docs/media/agentic_datacenter_visual.webp" alt="Illustration of the Agentic-Datacenter reference facility" width="720">](https://github.com/agentic-datacenter/agentic-datacenter)
+
+ADC connects autonomous decisions to a simulated data center with IT workloads, cooling, power and operational constraints. It evaluates both the actions a governance system permits and the counterfactual consequences of actions it blocks.
+
+- **Comparable evaluation:** frozen benchmark versions, common scenarios, seeds, contracts and reference controls.
+- **Continuous testing:** weekly development scenarios drawn from public randomness, with versioned generators and attested participant reports.
+- **Interoperability:** bring your own agent, governance system, evidence verifier, equipment model or facility profile.
+- **Grid-aware operations:** executable grid requirement profiles and separate tests of voltage ride-through, load recovery, ramp limits and policy enforcement.
+
+**Explore:** [Documentation](https://agentic-datacenter.github.io/agentic-datacenter/) · [Demo and result report](https://github.com/agentic-datacenter/agentic-datacenter/blob/main/docs/demo/result-report.md) · [Public benchmark](https://github.com/agentic-datacenter/agentic-datacenter/blob/main/docs/bench/PUBLIC_TEST.md) · [Participants and results](https://agentic-datacenter.github.io/agentic-datacenter/bench/participants/) · [Weekly tests](https://github.com/agentic-datacenter/agentic-datacenter/blob/main/docs/bench/WEEKLY.md)
+
+**An example of the feedback loop:** ADC exposed a mandate-verification weakness in REMORA. The finding, fix and before/after results are documented in the [public participant registry](https://agentic-datacenter.github.io/agentic-datacenter/bench/participants/). REMORA is explicitly identified as a benchmark-author system; external participants are listed separately.
+
+**Get involved:** [Bring your governance](https://github.com/agentic-datacenter/agentic-datacenter/blob/main/docs/guides/bring-your-own-gate.md) · [Share grid requirements](https://github.com/agentic-datacenter/agentic-datacenter/blob/main/docs/guides/bring-your-grid-requirements.md) · [Contribute a scenario](https://github.com/agentic-datacenter/agentic-datacenter/blob/main/docs/guides/propose-a-scenario.md)
+
+*Scope: simulation only, with a generic reference facility not yet calibrated against a real data center. Grid tests are outside the frozen benchmark and do not demonstrate regulatory compliance or actual grid stability. Public research and evaluation are permitted under the project's source-available licence.*
+
+### 2. [REMORA Research](https://github.com/darklordVirtual/REMORA-research): Governed AI execution
 
 Policy-gated tool execution with exact-call authorization, bounded review, separated dispatch, effect evidence and transparent negative-result reporting.
 
@@ -18,7 +39,7 @@ Policy-gated tool execution with exact-call authorization, bounded review, separ
 
 *Scope: research software for bounded, controlled pilot evaluation; not a certified production security product.*
 
-### 2. [autonomous-ot-control](https://github.com/darklordVirtual/autonomous-ot-control): Governed digital caretaker
+### 3. [autonomous-ot-control](https://github.com/darklordVirtual/autonomous-ot-control): Governed digital caretaker
 
 A runnable **simulation-only** testbed for HVAC, lighting and other building controls. It combines signed work orders, separate credentials, policy decisions, simulated actuators and independent read-back. The tests demonstrate where action permission and observed effect must be checked separately.
 
@@ -26,7 +47,7 @@ A runnable **simulation-only** testbed for HVAC, lighting and other building con
 
 *Scope: simulated plant and bounded test runs. No physical OT/BMS write path.*
 
-### 3. [EOS / Proptech.Energy](https://github.com/darklordVirtual/EOS): Data and AI for building operations
+### 4. [EOS / Proptech.Energy](https://github.com/darklordVirtual/EOS): Data and AI for building operations
 
 Building-energy software with meter ingestion, multi-tenant data, dashboards, anomaly analysis and AI-assisted operational insights, informed by hands-on infrastructure and building-systems work.
 
@@ -55,6 +76,7 @@ These are **review and engineering contributions**; they are not claims of prima
 
 I prefer a reproducible test and a narrow claim over an impressive number without context.
 
+- **[ADC public results and findings](https://agentic-datacenter.github.io/agentic-datacenter/bench/participants/)**: distinguishes participant declarations, measured results, attestation and independent verification or reproduction.
 - **[REMORA claim register](https://github.com/darklordVirtual/REMORA-research/blob/master/docs/assurance/claim_register_v1.yaml)**: claims tied to evidence and evaluation scope.
 - **[Capability maturity register](https://github.com/darklordVirtual/REMORA-research/blob/master/docs/assurance/capability_register_v1.yaml)**: implemented, connected and unestablished capabilities.
 - **[Negative results](https://github.com/darklordVirtual/REMORA-research/blob/master/NEGATIVE_RESULTS.md)**: what did *not* work, and where utility or assurance remains limited.
@@ -68,6 +90,6 @@ I am the founder and managing director of **[Luftfiber AS](https://luftfiber.no/
 
 **Technology:** Python · TypeScript/React · PostgreSQL/Supabase · REST APIs · Docker/Linux · LLMs and tool integrations · policy-as-code · networking and OT/IoT.
 
-I welcome **engineering collaboration, independent reproduction, technical review and applied-AI/product discussions**.
+I welcome **research collaboration, independent reproduction, technical review and applied-AI/product discussions**, particularly with AI governance developers, data center operators, equipment manufacturers, grid operators and researchers.
 
 **[Email](mailto:stian@luftfiber.no) · [LinkedIn](https://www.linkedin.com/in/stianskogbrott/) · [Luftfiber AS](https://luftfiber.no/)**
