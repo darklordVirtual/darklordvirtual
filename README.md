@@ -4,9 +4,11 @@
 
 I design and build software that connects AI reasoning to **controlled, observable real-world actions**. My current focus is the safety and assurance of autonomous infrastructure operations through [Agentic-Datacenter](https://github.com/agentic-datacenter/agentic-datacenter) and [REMORA Research](https://github.com/darklordVirtual/REMORA-research). My work spans Python, API integrations, identity and authorization, distributed systems, operational networks and evidence-driven evaluation.
 
+I also serve as a maintainer of the [Agent Governance Vocabulary](https://github.com/NOSAI-Federation/agent-governance-vocabulary) within the [NOSAI Federation](https://github.com/NOSAI-Federation).
+
 **My engineering principle:** a model can propose an action; it should not grant itself the authority to execute it.
 
-**[See working systems](#selected-engineering-work) · [Public RFC contributions](#public-rfc-contributions-and-technical-reviews) · [Inspect the evidence](#evidence-and-claim-boundaries) · [Get in touch](#background-and-contact)**
+**[See working systems](#selected-engineering-work) · [NOSAI Federation](#nosai-federation-and-agent-governance-vocabulary) · [Public RFC contributions](#public-rfc-contributions-and-technical-reviews) · [Inspect the evidence](#evidence-and-claim-boundaries) · [Get in touch](#background-and-contact)**
 
 ## Selected engineering work
 
@@ -60,6 +62,20 @@ Building-energy software with meter ingestion, multi-tenant data, dashboards, an
 - **[vericlaim](https://github.com/darklordVirtual/vericlaim)**: CI-oriented checks for drift between technical claims and supporting artifacts.
 
 My applied-AI experiments also include **DressMeUp/StyleDNA**, a virtual fashion try-on and AI-styling prototype. I do not present this as a reproducible public deployment.
+
+## NOSAI Federation and Agent Governance Vocabulary
+
+**Maintainer — [Agent Governance Vocabulary (AGV)](https://github.com/NOSAI-Federation/agent-governance-vocabulary), active since 7 December 2026.**
+
+The [NOSAI Federation](https://github.com/NOSAI-Federation) (Federation of Neutral Open-Source AI Infrastructure) brings independent projects together to improve the interoperability of AI agent infrastructure through shared terminology, technical discussion and collaborative research.
+
+AGV is a vendor-neutral vocabulary and crosswalk registry for agent identity, authorization, delegation, revocation, trust and evidence. It documents both semantic alignment and non-equivalence between independent systems without requiring them to adopt the same internal implementation.
+
+My responsibilities include maintaining REMORA's entries and documentation, reviewing relevant pull requests within my agreed scope, and contributing implementation-grounded feedback on governance signals and evidence boundaries.
+
+**Explore:** [Federation](https://github.com/NOSAI-Federation) · [Vocabulary](https://github.com/NOSAI-Federation/agent-governance-vocabulary) · [Public crosswalk matrix](https://nosai-federation.github.io/agent-governance-vocabulary/) · [REMORA crosswalk](https://github.com/NOSAI-Federation/agent-governance-vocabulary/blob/main/crosswalk/remora.yaml) · [Maintainer register](https://github.com/NOSAI-Federation/agent-governance-vocabulary/blob/main/MAINTAINERS.md) · [Community discussions](https://github.com/orgs/NOSAI-Federation/discussions)
+
+*Scope: repository maintainer with a defined remit, not federation ownership or representation. Vocabulary mappings support comparison; they do not establish runtime interoperability, security certification or endorsement.*
 
 ## Public RFC contributions and technical reviews
 
